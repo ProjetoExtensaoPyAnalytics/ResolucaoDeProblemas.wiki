@@ -40,10 +40,10 @@ if medicamento_input:
 
 Aqui, o usuário insere o nome do medicamento na caixa de texto, e o sistema realiza a busca no dataframe, retornando as unidades de saúde onde ele está disponível.
 
-Visualização: Medicamentos por Apresentação
+###Visualização: Medicamentos por Apresentação
 Essa visualização agrupa os medicamentos com base em suas apresentações (como comprimidos, xaropes e injeções) e exibe a quantidade disponível em cada categoria por meio de um gráfico de barras:
 
-python
+```python
 Copy code
 df['Apresentação Agrupada'] = df['Apresentação'].apply(agrupar_apresentacao)
 presentation_count = df['Apresentação Agrupada'].value_counts()
@@ -57,12 +57,14 @@ presentation_fig = px.bar(
     color_discrete_sequence=px.colors.qualitative.Set2
 )
 st.plotly_chart(presentation_fig)
+```
+
 Este gráfico ajuda a compreender quais formas de apresentação dos medicamentos são mais comuns, auxiliando no planejamento e atendimento às necessidades dos pacientes.
 
-Visualização: Medicamentos por Unidade de Saúde
+###Visualização: Medicamentos por Unidade de Saúde
 A distribuição de medicamentos entre as unidades de saúde é apresentada em outro gráfico, como mostrado no trecho abaixo:
 
-python
+```python
 Copy code
 farmacia_count = df[df['Local de acesso'].str.contains("Farmácia Bom Pastor", case=False, na=False)].shape[0]
 ubs_count = df[df['Local de acesso'].str.contains("UBS", case=False, na=False)].shape[0]
@@ -76,6 +78,6 @@ bar_fig = px.bar(
     color_discrete_sequence=["lightgreen", "lightblue"]
 )
 st.plotly_chart(bar_fig)
-Esse gráfico permite identificar quais unidades possuem maior ou menor disponibilidade de medicamentos, auxiliando na distribuição e no acesso equitativo aos medicamentos.
+```
 
-Esperamos que essa aba contribua para a transparência e acessibilidade dos dados de saúde pública em Araranguá. Caso queira contribuir ou relatar problemas, fique à vontade para abrir uma issue!
+Esse gráfico permite identificar quais unidades possuem maior ou menor disponibilidade de medicamentos, auxiliando na distribuição e no acesso equitativo aos medicamentos.
