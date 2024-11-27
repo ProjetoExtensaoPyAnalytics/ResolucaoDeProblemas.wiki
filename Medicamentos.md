@@ -40,7 +40,7 @@ if medicamento_input:
 
 Aqui, o usuário insere o nome do medicamento na caixa de texto, e o sistema realiza a busca no dataframe, retornando as unidades de saúde onde ele está disponível.
 
-###Visualização: Medicamentos por Apresentação
+### Visualização: Medicamentos por Apresentação
 Essa visualização agrupa os medicamentos com base em suas apresentações (como comprimidos, xaropes e injeções) e exibe a quantidade disponível em cada categoria por meio de um gráfico de barras:
 
 ```python
@@ -61,7 +61,7 @@ st.plotly_chart(presentation_fig)
 
 Este gráfico ajuda a compreender quais formas de apresentação dos medicamentos são mais comuns, auxiliando no planejamento e atendimento às necessidades dos pacientes.
 
-###Visualização: Medicamentos por Unidade de Saúde
+### Visualização: Medicamentos por Unidade de Saúde
 A distribuição de medicamentos entre as unidades de saúde é apresentada em outro gráfico, como mostrado no trecho abaixo:
 
 ```python
