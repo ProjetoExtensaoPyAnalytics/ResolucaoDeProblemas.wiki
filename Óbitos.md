@@ -1,5 +1,3 @@
-## Óbitos
-
 A página de **Óbitos** na aplicação do **Portal de Dados de Saúde de Araranguá** tem como objetivo principal fornecer uma visualização detalhada das causas de óbitos no município de Araranguá, segmentada por causas e por sexo. A funcionalidade permite:
 
 - **Analisar a evolução de óbitos** ao longo dos anos por causa.
