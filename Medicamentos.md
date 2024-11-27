@@ -1,5 +1,3 @@
-## Medicamentos
-
 A página de **Medicamentos** na aplicação do **Portal de Dados de Saúde de Araranguá** tem como objetivo principal facilitar a consulta de medicamentos disponíveis na rede pública de saúde do município. Essa funcionalidade permite:  
 
 - **Buscar medicamentos** e verificar onde estão disponíveis nas unidades públicas de saúde.  
