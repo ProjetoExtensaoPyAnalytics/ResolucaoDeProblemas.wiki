@@ -35,7 +35,8 @@ if medicamento_input:
         st.write("Disponível nos locais:")
         st.markdown(", ".join(f"`{loc}`" for loc in local_de_acesso))
     else:
-        st.warning(f"⚠️ O medicamento '{medicamento_input}' não está disponível.")```
+        st.warning(f"⚠️ O medicamento '{medicamento_input}' não está disponível.")
+```
 
 Aqui, o usuário insere o nome do medicamento na caixa de texto, e o sistema realiza a busca no dataframe, retornando as unidades de saúde onde ele está disponível.
 
